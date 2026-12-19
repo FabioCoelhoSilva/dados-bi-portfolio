@@ -1,3 +1,24 @@
+# Sistema e ambiente
 .DS_Store
 *.env
+*.key
+*.pem
 __pycache__/
+
+# Documentos pessoais e sensíveis (nunca subir)
+*.pdf
+*.doc
+*.docx
+*contrato*
+*comprovante*
+*aso*
+*exame*
+*historico*
+*declaracao*
+*certificado*
+
+# Dados reais (use apenas amostras sintéticas em data_sample/)
+*.xlsx
+*.xls
+*.csv
+!data_sample/*.csv
