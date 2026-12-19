@@ -22,3 +22,7 @@ __pycache__/
 *.xls
 *.csv
 !data_sample/*.csv
+
+# Documentacao tecnica do repositorio
+!docs/
+!docs/**
